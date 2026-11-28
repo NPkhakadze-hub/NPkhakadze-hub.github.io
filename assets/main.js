@@ -123,11 +123,12 @@
   if(!f) return;
   function compose(){
     var g=function(n){var el=f.elements[n];return el?String(el.value||'').trim():'';};
-    var L=['გამარჯობა, ნოდარ! საიტიდან გწერ.'];
-    if(g('name'))    L.push('სახელი: '+g('name'));
-    if(g('goal'))    L.push('რისთვის: '+g('goal'));
-    if(g('phone'))   L.push('ტელეფონი: '+g('phone'));
-    if(g('message')) L.push('დამატებით: '+g('message'));
+    var D=f.dataset;   // EN/DE გვერდზე წარწერები data-*-შია (agentpages._lead_form); ქართული — ნაგულისხმევი
+    var L=[D.hello||'გამარჯობა, ნოდარ! საიტიდან გწერ.'];
+    if(g('name'))    L.push((D.lName||'სახელი')+': '+g('name'));
+    if(g('goal'))    L.push((D.lGoal||'რისთვის')+': '+g('goal'));
+    if(g('phone'))   L.push((D.lPhone||'ტელეფონი')+': '+g('phone'));
+    if(g('message')) L.push((D.lMsg||'დამატებით')+': '+g('message'));
     return L.join('\n');
   }
   function track(method){
@@ -148,7 +149,7 @@
     if(!f.reportValidity()) return;
     track('email');
     location.href='mailto:'+mail.dataset.email+
-      '?subject='+encodeURIComponent('ინგლისურის გაკვეთილები — საიტიდან')+
+      '?subject='+encodeURIComponent(f.dataset.subject||'ინგლისურის გაკვეთილები — საიტიდან')+
       '&body='+encodeURIComponent(compose());
   });
 })();
