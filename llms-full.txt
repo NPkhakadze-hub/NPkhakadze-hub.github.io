@@ -26,6 +26,10 @@ Site languages: Georgian (default, /), English (/en/), German (/de/). The blog e
 - [Blog (English)](https://learnenglishonlinecourses.com/en/blog/) · [Blog (German)](https://learnenglishonlinecourses.com/de/blog/): the articles for English- and German-speaking learners
 - [RSS](https://learnenglishonlinecourses.com/blog/rss.xml) · [Sitemap](https://learnenglishonlinecourses.com/sitemap.xml)
 
+## Lessons by goal (English and German pages)
+
+- [Englisch auffrischen: Schulenglisch wieder zum Sprechen bringen](https://learnenglishonlinecourses.com/de/englisch-auffrischen/): Englisch auffrischen im Einzelunterricht online: Schulenglisch aktivieren und wieder ins Sprechen kommen. Einstiegspaket 300 € / 8 Stunden zu je 75 Minuten.
+
 ## Articles (Georgian; Markdown versions)
 
 - [Bigger, the best — შედარებითი და აღმატებითი ხარისხი ინგლისურში](https://learnenglishonlinecourses.com/blog/comparatives-superlatives.md): როდის -er და როდის more, better თუ more better, than და as … as — შედარებითი და აღმატებითი ხარისხი ქართულად, მაგალითებით.
@@ -53,7 +57,7 @@ Site languages: Georgian (default, /), English (/en/), German (/de/). The blog e
 - [სიტყვა დამავიწყდა — 15 ფრაზა, რომ ინგლისურად საუბარი არ შეწყდეს](https://learnenglishonlinecourses.com/blog/sitkva-damavitsyda.md): რა გააკეთო, როცა ინგლისურად ლაპარაკისას სიტყვა გავიწყდება: 15 მზა ფრაზა, ოთხი ხერხი და თამაში, რომლითაც ამ უნარს გაივარჯიშებ.
 - [Small talk ინგლისურად — როგორ დავიწყოთ, გავაგრძელოთ და დავასრულოთ საუბარი](https://learnenglishonlinecourses.com/blog/small-talk-inglisurad.md): მოკლე საუბარი უცნობთან, კოლეგასთან თუ ონლაინ შეხვედრაზე: ფრაზები დასაწყებად და დასასრულებლად, ფორმულა, რომ საუბარი არ გაწყდეს, და ხაფანგი „I'm normal“.
 - [IELTS Writing Task 2 — სტრუქტურა და 5 შეცდომა, რომელიც ქულას აკლებს](https://learnenglishonlinecourses.com/blog/ielts-writing-task-2.md): IELTS Writing Task 2: ოთხი კრიტერიუმი, ოთხაბზაციანი სტრუქტურა, 40 წუთის განაწილება და ხუთი შეცდომა, რომელიც ქულას ყველაზე ხშირად აკლებს.
-- [Modal verbs ქართულად — can, could, may, might, must, should](https://learnenglishonlinecourses.com/blog/modal-verbs-kartulad.md): can, could, may, might, must, should და have to — რომელი რას ნიშნავს, სამი საერთო წესი და განსხვავება mustn't-სა და don't have to-ს შორის.
+- [Modal verbs ქართულად — can, could, may, might, must, should](https://learnenglishonlinecourses.com/blog/modal-verbs-kartulad.md): ისწავლე, როგორ გამოიყენო სწორად ინგლისური მოდალური ზმნები: can, could, may, might, must და should. ახსნა ქართულად, ცხრილი, ტიპური შეცდომები და მაგალითები.
 - [როგორ დავიმახსოვროთ ინგლისური სიტყვები — სისტემა, რომელიც მუშაობს](https://learnenglishonlinecourses.com/blog/sitkvebis-damakhsovreba.md): რატომ გვავიწყდება ახალი სიტყვები და როგორ ვისწავლოთ ისე, რომ დარჩეს: დაშორებული გამეორება, აქტიური გახსენება, სწორი ბარათი და კონტექსტი.
 - [IELTS, TOEFL თუ Duolingo — რომელი ავირჩიო და რომელი ქვეყნისთვის](https://learnenglishonlinecourses.com/blog/ielts-toefl-tu-duolingo.md): IELTS, TOEFL iBT და Duolingo English Test — ხანგრძლივობა, ქულების სკალა, შედეგის ვადა და ვინ რას იღებს გერმანიაში, აშშ-ში, კანადასა და დიდ ბრიტანეთში.
 - [ინგლისურის სწავლა ფილმებით და სერიალებით — მეთოდი, რომელიც მუშაობს](https://learnenglishonlinecourses.com/blog/inglisuri-filmebit-serialebit.md): როგორ ვისწავლოთ ინგლისური ფილმებითა და სერიალებით: ტიტრების სამი ეტაპი, 2-წუთიანი სცენის გამეორება, ფრაზების ბარათები და რატომ არ მუშაობს უბრალოდ ყურება.
@@ -79,18 +83,18 @@ Site languages: Georgian (default, /), English (/en/), German (/de/). The blog e
 - [ინგლისური გერმანიაში ემიგრაციამდე — რა უნდა იცოდე ქართველმა](https://learnenglishonlinecourses.com/blog/inglisuri-germaniashi-emigraciamde.md): სად გჭირდება ინგლისური გერმანიაში, რა უნდა იცოდე წასვლამდე, სჭირდება თუ არა სერტიფიკატი და როგორ ვისწავლოთ ორი ენა ერთდროულად.
 - [ინგლისურის რეპეტიტორი ონლაინ — როგორ ავირჩიოთ: 10 კითხვა](https://learnenglishonlinecourses.com/blog/how-to-choose-english-tutor.md): ინგლისურის რეპეტიტორი ონლაინ — როგორ ავირჩიოთ: 10 კითხვა დონის შემოწმებაზე, სალაპარაკო დროზე, მასალაზე, უკუკავშირზე და საგანგაშო ნიშნებზე.
 - [სასაუბრო ინგლისური — როგორ ვისწავლოთ ლაპარაკი, არა მხოლოდ წესები](https://learnenglishonlinecourses.com/blog/conversational-english.md): სასაუბრო ინგლისური: რა არის სინამდვილეში, რატომ ვიცით წესები და ვერ ვლაპარაკობთ, ექვსი შემადგენელი ნაწილი, 20 ფრაზა ქართული თარგმანით და ტიპური შეცდომები.
-- [ინგლისურში მომზადება ონლაინ — გამოცდა, გასაუბრება, უნივერსიტეტი](https://learnenglishonlinecourses.com/blog/english-exam-preparation-online.md): ინგლისურში მომზადება ონლაინ — გამოცდისთვის (IELTS და სხვა), გასაუბრებისა და სკოლისთვის: რით განსხვავდება ჩვეულებრივი გაკვეთილებისგან და როგორ იგეგმება.
+- [ინგლისურში მომზადება ონლაინ — გამოცდა, გასაუბრება, უნივერსიტეტი](https://learnenglishonlinecourses.com/blog/english-exam-preparation-online.md): როგორ მოემზადო ონლაინ და ეფექტურად IELTS-ისთვის, TOEFL-ისთვის ან ერთიანი ეროვნული გამოცდისთვის: სასწავლო გეგმა, ოთხივე უნარის ვარჯიში და პრაქტიკული რჩევები.
 - [ინგლისური ზრდასრულებისთვის — როგორ დავიწყოთ 30, 40 თუ 50 წლის ასაკში](https://learnenglishonlinecourses.com/blog/english-for-adults.md): ინგლისურის სწავლა ზრდასრულ ასაკში: მითები („გვიანია“, „მეხსიერება აღარ მაქვს“), რა ეხმარება ზრდასრულს სინამდვილეში და როგორია პირველი კვირა.
 - [ქართულენოვანი მოსწავლეების 10 ყველაზე ხშირი შეცდომა ინგლისურში](https://learnenglishonlinecourses.com/blog/top-10-georgian-mistakes-in-english.md): ტიპური შეცდომები ინგლისურში, რომლებსაც ქართულენოვანი მოსწავლეები ხშირად უშვებენ: I'm agree, too/very, say/tell, არტიკლები, -s და სხვა — ❌/✅ მაგალითებით.
-- [ინგლისური დამწყებთათვის — საიდან დავიწყო: A1 გეგმა ქართულად](https://learnenglishonlinecourses.com/blog/english-for-beginners.md): ინგლისურის სწავლა ნულიდან: პირველი ფრაზები (be, have, can, like, want), რა არ უნდა გააკეთო თავიდანვე და რა თანმიმდევრობით მიდის დამწყების პირველი თვე.
-- [ინგლისურის დონეები A1–C2 — რას ნიშნავს და რომელზე ხარ](https://learnenglishonlinecourses.com/blog/english-levels-a1-c2.md): ინგლისურის დონეები A1–C2 პრაქტიკაში: რისი გაკეთება შეგიძლია თითოეულზე, რა დონე სჭირდება სამსახურს, უნივერსიტეტს, ემიგრაციას და როგორ განსაზღვრო შენი.
+- [ინგლისური დამწყებთათვის — საიდან დავიწყო: A1 გეგმა ქართულად](https://learnenglishonlinecourses.com/blog/english-for-beginners.md): საიდან დაიწყო ინგლისურის სწავლა ნულიდან? პრაქტიკული გზამკვლევი დამწყებთათვის: პირველი ნაბიჯები, საბაზისო ფრაზები, რა არ უნდა გააკეთო თავიდანვე და პირველი თვის გეგმა.
+- [ინგლისურის დონეები A1–C2 — რას ნიშნავს და რომელზე ხარ](https://learnenglishonlinecourses.com/blog/english-levels-a1-c2.md): გაიგე, რას ნიშნავს A1, A2, B1, B2, C1 და C2 დონე, რამდენი საათი სჭირდება ერთ დონეს და როგორ შეამოწმო შენი დონე.
 - [ბიზნეს ინგლისური: 40 ფრაზა ელფოსტის, შეხვედრისა და პრეზენტაციისთვის](https://learnenglishonlinecourses.com/blog/business-english-phrases.md): ბიზნეს ინგლისური სამსახურისთვის: 40 ფრაზა საქმიანი მიმოწერის, შეხვედრის, პრეზენტაციისა და small talk-ისთვის — რეგისტრის შენიშვნები და ტიპური შეცდომები.
 - [ინგლისური ემიგრაციისთვის — გერმანია და აშშ: რა დონე გჭირდება](https://learnenglishonlinecourses.com/blog/english-for-emigration-germany-usa.md): ინგლისური ემიგრაციისთვის: რით განსხვავდება გერმანია და აშშ, რა დონის ინგლისური გჭირდება (B1/B2/C1), რომელი უნარი პირველ რიგში და ხუთნაბიჯიანი გეგმა.
-- [Present Simple თუ Present Continuous — განსხვავება მაგალითებით](https://learnenglishonlinecourses.com/blog/present-simple-vs-continuous.md): ქართული „ვმუშაობ“ ორივეს ნიშნავს, ინგლისური კი ირჩევს. Present Simple და Present Continuous: წესი, სიგნალური სიტყვები, state verbs და სავარჯიშო პასუხებით.
+- [Present Simple თუ Present Continuous — განსხვავება მაგალითებით](https://learnenglishonlinecourses.com/blog/present-simple-vs-continuous.md): როდის ვიყენებთ Present Simple-ს და როდის Present Continuous-ს? მარტივი ახსნა ქართულად, შედარებითი ცხრილი, სიგნალური სიტყვები და პრაქტიკული მაგალითები.
 - [since თუ for — როგორ ვთქვათ „ხუთი წელია“ ინგლისურად](https://learnenglishonlinecourses.com/blog/since-vs-for.md): since საწყის წერტილს აღნიშნავს, for — ხანგრძლივობას. რატომ არის „I live here for five years“ შეცდომა, „How long…?“ კითხვები, ago და სავარჯიშო პასუხებით.
-- [some თუ any — წესი, გამონაკლისები და ხშირი შეცდომა](https://learnenglishonlinecourses.com/blog/some-vs-any.md): some მტკიცებითში, any უარყოფასა და კითხვაში — და ორი გამონაკლისი: შეთავაზება (Would you like some tea?) და any = „ნებისმიერი“. შედარება ქართულთან.
+- [some თუ any — წესი, გამონაკლისები და ხშირი შეცდომა](https://learnenglishonlinecourses.com/blog/some-vs-any.md): მარტივად დაიმახსოვრე, როდის გამოიყენო ინგლისურში Some და როდის — Any. მოკლე წესები, გამონაკლისი შემთხვევები (თხოვნა, შეთავაზება) და სავარჯიშო.
 - [Present Perfect თუ Past Simple — როგორ ავირჩიოთ სწორი დრო](https://learnenglishonlinecourses.com/blog/present-perfect-vs-past-simple.md): ქართულს ეს განსხვავება აქვს: „ვნახე“ ≠ „მინახავს“. სწორედ ეს გვეხმარება — მარტივი წესი, სიგნალური სიტყვები და სავარჯიშო პასუხებით.
-- [a, an თუ the — არტიკლები მარტივად და გასაგებად](https://learnenglishonlinecourses.com/blog/articles-a-an-the.md): a, an თუ the? ქართულში არტიკლი არ არსებობს და სწორედ აქ ვუშვებთ ყველაზე მეტ შეცდომას. სამი კითხვა, რომელიც შემთხვევათა უმეტესობას წყვეტს, და ტესტი პასუხებით.
+- [a, an თუ the — არტიკლები მარტივად და გასაგებად](https://learnenglishonlinecourses.com/blog/articles-a-an-the.md): აღარ აურიო არტიკლები: A, An, The და ნულოვანი არტიკლის გამოყენების მარტივი წესები ქართულად, გამონაკლისები და ყოველდღიური მაგალითები.
 - [in, on თუ at — წინდებულები დროსა და ადგილზე](https://learnenglishonlinecourses.com/blog/in-on-at.md): დიდიდან პატარისკენ: ერთი მარტივი სურათი, რომელიც წინდებულების არჩევას ლოგიკურს ხდის. და ყველაზე ხშირი შეცდომები.
 - [will, going to თუ Present Continuous — მომავალი დროის სამი ფორმა](https://learnenglishonlinecourses.com/blog/will-vs-going-to.md): ქართულად მომავალი ერთია, ინგლისურად სამი. თითოეული განსხვავებულ განწყობას გადმოსცემს — და if/when-თან განსაკუთრებული წესი მოქმედებს.
 - [much, many თუ a lot of — და რატომ არის „advices“ შეცდომა](https://learnenglishonlinecourses.com/blog/much-many-a-lot.md): დათვლადი და უთვლადი არსებითი სახელები, a few-სა და few-ს შორის განსხვავება და სია სიტყვებისა, რომლებიც ინგლისურად მრავლობითში არ დგება.
@@ -147,7 +151,7 @@ Site languages: Georgian (default, /), English (/en/), German (/de/). The blog e
 - [Conversational English — how to learn to speak, not just the rules](https://learnenglishonlinecourses.com/en/blog/conversational-english-how-to-learn-speaking.html): Conversational English: what it really is, why we know the rules but can't speak, its six building blocks, 20 everyday phrases and typical mistakes.
 - [Online English preparation — exams, interviews, university](https://learnenglishonlinecourses.com/en/blog/english-exam-preparation-online.html): Online English preparation for exams (IELTS and others), job interviews and school: how it differs from ordinary lessons and how the plan is put together.
 - [English for adults — how to start at 30, 40 or 50](https://learnenglishonlinecourses.com/en/blog/learning-english-as-an-adult.html): Learning English as an adult: the myths (“it's too late”, “my memory is bad”), what really helps adult learners and what the first week looks like.
-- [The 10 most common mistakes in English — and how to fix them](https://learnenglishonlinecourses.com/en/blog/most-common-mistakes-in-english.html): Typical mistakes learners make in English: I'm agree, too vs very, say vs tell, articles, the third-person -s and more — with ❌/✅ examples.
+- [The 10 most common mistakes in English — and how to fix them](https://learnenglishonlinecourses.com/en/blog/most-common-mistakes-in-english.html): The 10 mistakes English learners make most often — I'm agree, too vs very, say vs tell, articles, the third-person -s — each with ❌/✅ examples, plus a short self-test.
 - [English for beginners — where to start: an A1 plan](https://learnenglishonlinecourses.com/en/blog/learn-english-from-scratch.html): Learning English from scratch: your first phrases (be, have, can, like, want), what not to do at the start, and the order of a beginner's first month.
 - [English levels A1–C2 — what they mean and which one you’re at](https://learnenglishonlinecourses.com/en/blog/english-levels-a1-c2.html): English levels A1–C2 in practice: what you can do at each one, which level you need for work, university or emigration, and how to work out your own.
 - [Business English: 40 phrases for emails, meetings and presentations](https://learnenglishonlinecourses.com/en/blog/business-english-phrases.html): Business English for work: 40 phrases for emails, meetings, presentations and small talk — with notes on formal vs neutral register and typical mistakes.
@@ -4276,7 +4280,7 @@ Writing-ის სულ 60 წუთიდან დაახლოებით
 
 # Modal verbs ქართულად — can, could, may, might, must, should
 
-> can, could, may, might, must, should და have to — რომელი რას ნიშნავს, სამი საერთო წესი და განსხვავება mustn't-სა და don't have to-ს შორის.
+> ისწავლე, როგორ გამოიყენო სწორად ინგლისური მოდალური ზმნები: can, could, may, might, must და should. ახსნა ქართულად, ცხრილი, ტიპური შეცდომები და მაგალითები.
 
 - კატეგორია: გრამატიკა · წაკითხვა: 8 წუთი · გამოქვეყნდა: 22 სექტემბერი, 2026
 - ავტორი: ნოდარი — საერთაშორისო დონის ინგლისურის მასწავლებელი და მენტორი
@@ -8054,7 +8058,7 @@ B2-დან ზემოთ კი მშობლიურ მოლაპა�
 
 # ინგლისურში მომზადება ონლაინ — გამოცდა, გასაუბრება, უნივერსიტეტი
 
-> ინგლისურში მომზადება ონლაინ — გამოცდისთვის (IELTS და სხვა), გასაუბრებისა და სკოლისთვის: რით განსხვავდება ჩვეულებრივი გაკვეთილებისგან და როგორ იგეგმება.
+> როგორ მოემზადო ონლაინ და ეფექტურად IELTS-ისთვის, TOEFL-ისთვის ან ერთიანი ეროვნული გამოცდისთვის: სასწავლო გეგმა, ოთხივე უნარის ვარჯიში და პრაქტიკული რჩევები.
 
 - კატეგორია: პრაქტიკა · წაკითხვა: 5 წუთი · გამოქვეყნდა: 22 აგვისტო, 2026
 - ავტორი: ნოდარი — საერთაშორისო დონის ინგლისურის მასწავლებელი და მენტორი
@@ -8466,7 +8470,7 @@ Present Simple-ში *he / she / it*-თან ზმნას *-s* ემა�
 
 # ინგლისური დამწყებთათვის — საიდან დავიწყო: A1 გეგმა ქართულად
 
-> ინგლისურის სწავლა ნულიდან: პირველი ფრაზები (be, have, can, like, want), რა არ უნდა გააკეთო თავიდანვე და რა თანმიმდევრობით მიდის დამწყების პირველი თვე.
+> საიდან დაიწყო ინგლისურის სწავლა ნულიდან? პრაქტიკული გზამკვლევი დამწყებთათვის: პირველი ნაბიჯები, საბაზისო ფრაზები, რა არ უნდა გააკეთო თავიდანვე და პირველი თვის გეგმა.
 
 - კატეგორია: პრაქტიკა · წაკითხვა: 5 წუთი · გამოქვეყნდა: 22 აგვისტო, 2026
 - ავტორი: ნოდარი — საერთაშორისო დონის ინგლისურის მასწავლებელი და მენტორი
@@ -8600,7 +8604,7 @@ A1 დონის ინგლისური სამ კონსტრუ�
 
 # ინგლისურის დონეები A1–C2 — რას ნიშნავს და რომელზე ხარ
 
-> ინგლისურის დონეები A1–C2 პრაქტიკაში: რისი გაკეთება შეგიძლია თითოეულზე, რა დონე სჭირდება სამსახურს, უნივერსიტეტს, ემიგრაციას და როგორ განსაზღვრო შენი.
+> გაიგე, რას ნიშნავს A1, A2, B1, B2, C1 და C2 დონე, რამდენი საათი სჭირდება ერთ დონეს და როგორ შეამოწმო შენი დონე.
 
 - კატეგორია: პრაქტიკა · წაკითხვა: 5 წუთი · გამოქვეყნდა: 22 აგვისტო, 2026
 - ავტორი: ნოდარი — საერთაშორისო დონის ინგლისურის მასწავლებელი და მენტორი
@@ -8972,7 +8976,7 @@ B1 — გადარჩენისა და მარტივი სამ�
 
 # Present Simple თუ Present Continuous — განსხვავება მაგალითებით
 
-> ქართული „ვმუშაობ“ ორივეს ნიშნავს, ინგლისური კი ირჩევს. Present Simple და Present Continuous: წესი, სიგნალური სიტყვები, state verbs და სავარჯიშო პასუხებით.
+> როდის ვიყენებთ Present Simple-ს და როდის Present Continuous-ს? მარტივი ახსნა ქართულად, შედარებითი ცხრილი, სიგნალური სიტყვები და პრაქტიკული მაგალითები.
 
 - კატეგორია: გრამატიკა · წაკითხვა: 6 წუთი · გამოქვეყნდა: 22 აგვისტო, 2026
 - ავტორი: ნოდარი — საერთაშორისო დონის ინგლისურის მასწავლებელი და მენტორი
@@ -9271,7 +9275,7 @@ How long have you…? — How long have you lived here? / How long have you been
 
 # some თუ any — წესი, გამონაკლისები და ხშირი შეცდომა
 
-> some მტკიცებითში, any უარყოფასა და კითხვაში — და ორი გამონაკლისი: შეთავაზება (Would you like some tea?) და any = „ნებისმიერი“. შედარება ქართულთან.
+> მარტივად დაიმახსოვრე, როდის გამოიყენო ინგლისურში Some და როდის — Any. მოკლე წესები, გამონაკლისი შემთხვევები (თხოვნა, შეთავაზება) და სავარჯიშო.
 
 - კატეგორია: გრამატიკა · წაკითხვა: 6 წუთი · გამოქვეყნდა: 22 აგვისტო, 2026
 - ავტორი: ნოდარი — საერთაშორისო დონის ინგლისურის მასწავლებელი და მენტორი
@@ -9546,7 +9550,7 @@ I have lived here for five years. since თითქმის ყოველთ
 
 # a, an თუ the — არტიკლები მარტივად და გასაგებად
 
-> a, an თუ the? ქართულში არტიკლი არ არსებობს და სწორედ აქ ვუშვებთ ყველაზე მეტ შეცდომას. სამი კითხვა, რომელიც შემთხვევათა უმეტესობას წყვეტს, და ტესტი პასუხებით.
+> აღარ აურიო არტიკლები: A, An, The და ნულოვანი არტიკლის გამოყენების მარტივი წესები ქართულად, გამონაკლისები და ყოველდღიური მაგალითები.
 
 - კატეგორია: გრამატიკა · წაკითხვა: 4 წუთი · გამოქვეყნდა: 20 აგვისტო, 2026
 - ავტორი: ნოდარი — საერთაშორისო დონის ინგლისურის მასწავლებელი და მენტორი
