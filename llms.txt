@@ -113,6 +113,9 @@ Site languages: Georgian (default, /), English (/en/), German (/de/). The blog e
 
 ## Articles (English)
 
+- [SAT Reading and Writing: the test where “almost right” is wrong](https://learnenglishonlinecourses.com/en/blog/sat-reading-and-writing-explained.html): How the SAT Reading and Writing section is built, why the “almost right” answer fools you, and how to prepare — with examples and a short exercise.
+- [SAT vocabulary: the words you think you know](https://learnenglishonlinecourses.com/en/blog/sat-vocabulary-words-in-context.html): A novel isn't always a book, and qualify isn't always about a diploma: 12 familiar words with surprising meanings, the Words in Context method and a quiz.
+- [SAT grammar: 8 rules and one semicolon](https://learnenglishonlinecourses.com/en/blog/sat-grammar-punctuation-rules.html): Where a semicolon goes, why however can't join two sentences and which commas don't belong — 8 SAT grammar rules explained with examples and a quiz.
 - [Comparatives and superlatives in English — bigger, the best](https://learnenglishonlinecourses.com/en/blog/comparatives-and-superlatives.html): When to use -er and when “more”, why “more better” is wrong, “than” and “as … as” — comparatives and superlatives explained with examples and a quiz.
 - [How to ask questions in English — word order and do/does/did](https://learnenglishonlinecourses.com/en/blog/how-to-ask-questions-in-english.html): Why “Where you live?” is a mistake: English question word order, do/does/did, Who called you? and Can you tell me where… — explained with examples.
 - [Bored or boring? -ed and -ing adjectives in English](https://learnenglishonlinecourses.com/en/blog/bored-vs-boring-ed-ing-adjectives.html): Why I'm boring means “I'm a dull person”: bored and boring, interested and interesting, excited and nervous — the rule, with examples and a short quiz.
@@ -179,6 +182,9 @@ Site languages: Georgian (default, /), English (/en/), German (/de/). The blog e
 
 ## Articles (German)
 
+- [SAT-Englisch: die Prüfung, in der „fast richtig“ falsch ist](https://learnenglishonlinecourses.com/de/blog/sat-englisch-reading-and-writing.html): Wie SAT Reading and Writing aufgebaut ist, warum dich die „fast richtige“ Antwort täuscht und wie du dich vorbereitest – mit Beispielen und Übung.
+- [SAT-Wortschatz: die Wörter, die du zu kennen glaubst](https://learnenglishonlinecourses.com/de/blog/sat-wortschatz-words-in-context.html): Novel ist nicht immer ein Roman: 12 bekannte englische Wörter mit überraschender Bedeutung, die Methode für Words in Context und eine kurze Übung.
+- [SAT-Grammatik: 8 Regeln und ein Semikolon](https://learnenglishonlinecourses.com/de/blog/sat-grammatik-kommaregeln.html): Wo das Semikolon steht, warum however keine zwei Sätze verbindet und welches Komma Deutsche zu viel setzen: 8 Regeln der SAT-Grammatik mit Übung.
 - [Komparativ und Superlativ im Englischen: bigger, more, the best](https://learnenglishonlinecourses.com/de/blog/komparativ-superlativ-englisch.html): Wann -er, wann more? Warum taller as me und more better falsch sind: Komparativ und Superlativ im Englischen mit than, as … as, Beispielen und Test.
 - [Fragen bilden auf Englisch: do, does, did und Wortstellung](https://learnenglishonlinecourses.com/de/blog/fragen-bilden-englisch.html): Warum Where live you? falsch ist: englische Fragen mit do/does/did, Who called you?, indirekte Fragen wie Can you tell me where… – mit Beispielen und Test.
 - [Bored oder boring? -ed- und -ing-Adjektive im Englischen](https://learnenglishonlinecourses.com/de/blog/bored-oder-boring-ed-ing-adjektive.html): Warum I'm boring „Ich bin langweilig“ heißt: bored und boring, interested und interesting, excited und nervous – die Regel mit Beispielen und Test.

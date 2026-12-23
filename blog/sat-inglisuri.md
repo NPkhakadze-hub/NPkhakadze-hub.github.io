@@ -116,7 +116,7 @@ SAT-ს ენის დონის ოფიციალური მოთხ
 > 1. Sleeping longer reduces stress in all students.
 > 2. Some of the students surveyed slept less than eight hours a night.
 > 3. Stress prevented some of the students from sleeping.
-> 4. Among the students surveyed, longer sleep was associated with lower reported stress.
+> 4. Among the students surveyed, sleeping at least eight hours a night was associated with lower reported stress.
 
 **პასუხები:** 1. *არა* — ერთი უნივერსიტეტის 200 სტუდენტი „ყველა სტუდენტი“ არ არის, კავშირი კი მიზეზს არ ნიშნავს. 2. *კი* — სხვანაირად შესადარებელი ჯგუფი არ იარსებებდა. 3. *არა* — ტექსტი მიზეზზე არაფერს ამბობს. 4. *კი* — ზუსტად ამას ამბობს ტექსტი, იმავე სიძლიერით.
 
