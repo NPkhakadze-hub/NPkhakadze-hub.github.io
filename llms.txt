@@ -14,7 +14,7 @@ Site languages: Georgian (default, /), English (/en/), German (/de/). The blog e
 
 ## Pages
 
-- [Home (Georgian)](https://learnenglishonlinecourses.com/): services, how lessons work, 23 student reviews, FAQ
+- [Home (Georgian)](https://learnenglishonlinecourses.com/): services, how lessons work, student reviews, FAQ
 - [Home (English)](https://learnenglishonlinecourses.com/en/): the same in English
 - [Home (German)](https://learnenglishonlinecourses.com/de/): the same in German
 - [About](https://learnenglishonlinecourses.com/about/): who the teacher is and how lessons work
