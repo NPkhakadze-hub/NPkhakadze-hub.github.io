@@ -39,6 +39,7 @@
 > ✅ The lesson **starts** at nine. — გაკვეთილი ცხრაზე იწყება.
 
 ერთი რამ დაიმახსოვრე: მესამე პირში (he, she, it) ზმნას **-s** ემატება. ეს პატარა ასო ყველაზე ხშირად იკარგება — ქვემოთ ცალკე ვნახავთ.
+ფორმების სრული ცხრილი და -s/-es/-ies-ის წესი ნახე სტატიაში [Present Simple ქართულად](https://learnenglishonlinecourses.com/blog/present-simple-kartulad.html).
 
 ## Present Continuous — როცა ახლა ხდება
 

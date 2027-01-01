@@ -32,6 +32,7 @@ Site languages: Georgian (default, /), English (/en/), German (/de/). The blog e
 
 ## Articles (Georgian; Markdown versions)
 
+- [Present Simple ქართულად — წესი, კითხვა, უარყოფა და სავარჯიშოები](https://learnenglishonlinecourses.com/blog/present-simple-kartulad.md): Present Simple ქართულად: დადებითი, უარყოფითი და კითხვითი ფორმების ცხრილი, -s, -es თუ -ies, do და does, ხშირი შეცდომები და სავარჯიშოები პასუხებით.
 - [SAT-ის ინგლისური: გამოცდა, სადაც „თითქმის სწორი“ მცდარია](https://learnenglishonlinecourses.com/blog/sat-inglisuri.md): როგორ არის აგებული SAT-ის Reading and Writing, რატომ გატყუებს „თითქმის სწორი“ პასუხი და როგორ მოემზადო — მაგალითებითა და სავარჯიშოთი.
 - [SAT-ის ლექსიკა: სიტყვები, რომლებიც ნაცნობი გგონია](https://learnenglishonlinecourses.com/blog/sat-leksika.md): Novel ყოველთვის რომანი არ არის, არც qualify — კვალიფიკაცია. 12 ნაცნობი სიტყვა მოულოდნელი მნიშვნელობით, Words in Context-ის მეთოდი და სავარჯიშო.
 - [SAT-ის გრამატიკა: 8 წესი და ერთი წერტილ-მძიმე](https://learnenglishonlinecourses.com/blog/sat-gramatika.md): სად ისმება წერტილ-მძიმე, რატომ არ არის however კავშირი და სად არის ზედმეტი მძიმე — SAT-ის გრამატიკის 8 წესი ქართულად, სავარჯიშოთი.
