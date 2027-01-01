@@ -22,9 +22,10 @@ Present Simple აღწერს იმას, რაც ზოგადად 
 
 ## სამი ფორმა ერთ ცხრილში
 
-პირიდადებითიუარყოფითიკითხვითი
-I / you / we / theyI **work**I **don't work****Do** you **work**?
-he / she / itShe **works**She **doesn't work****Does** she **work**?
+ფორმაI / you / we / theyhe / she / it
+დადებითიI **work**She **works**
+უარყოფითიI **don't work**She **doesn't work**
+კითხვითი**Do** you **work**?**Does** she **work**?
 
 ცხრილში ერთი კანონზომიერება ჩანს: თითო ზმნასთან მესამე პირის ნიშანი მხოლოდ ერთხელ გვხვდება. დადებით ფორმაში ის ზმნას ერთვის (*works*), უარყოფასა და კითხვაში კი *does*-ში გადადის და მთავარი ზმნა საწყის ფორმას იბრუნებს.
 
